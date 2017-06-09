@@ -14,7 +14,7 @@ export NDK
 
 * Set your NDK tool
 ```
-export PATH=$PATH:/Users/MAXWELL/Library/Android/sdk/platform-tools/
+export PATH=$PATH:{Your Path}/Library/Android/sdk/platform-tools/
 ```
 And then run ndk-build
 
